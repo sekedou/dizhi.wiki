@@ -1,11 +1,6 @@
 ##  无码屋最新域名：
-* 22av.us
-
-22pp.us
 
 33av.us
-
-4ww.us
 
 55av.us
 
@@ -23,16 +18,6 @@
 
 88pp.us
 
-99aa.us
-
-99av.us
-
-99pp.us
-
-9tt.us
-
-nn8.us
-
 pp3.us
 
 pp7.us
@@ -46,28 +31,6 @@ vv5.us
 网址找回邮件 ：wumawu888@gmail.com
 
 新增网址速度检测页面，可以选择最快的网址阅读 无码屋
-
-dzdz.us dz8.us
-
-dz6.us
-
-dz8.me
-
-dz7.me
-
-dz3.me
-
-dzdz.me
-
-ddzz.me
-
-dz5.me
-
-88666.ml
-
-88666.ga
-
-88666.cf
 
 662mmm.com
 
